@@ -131,7 +131,7 @@ _Note on Photography:_ All the images from this project are generated via **Goog
 - No console errors on the main pages: yes
 - jesseorndorff is a collaborator on this repo: yes
 - Supabase project restored and awake on (November 10, 2026)
-- Demo video link opens in a private window: not yet, (link)
-- Reflection pasted in the Canvas submission: not yet
-- Posted in the Show Your Archive discussion: not yet
-- Q&A slot booked for (date and time) not yet
+- Demo video link opens in a private window: yes, (https://youtu.be/yrfVXatvoIU)
+- Reflection pasted in the Canvas submission: yes
+- Posted in the Show Your Archive discussion: yes
+- Q&A slot booked for (date and time) yes (01/12/2026 at 2:00pm)
